@@ -443,9 +443,13 @@ html.motion-ready [data-reveal="clip"].inview{animation-name:revealClip}
   .section{padding:68px 0}
   .section h2{font-size:clamp(2.65rem,13vw,3.7rem)}
   .services::before,.helper::before,.why::before,.reviews::before,.faq::before,#visit::before{font-size:6.4rem;top:24px}
-  nav .wrap{min-height:66px}
+  nav .wrap{min-height:66px;gap:10px}
   nav.scrolled .wrap{min-height:58px}
-  nav.scrolled .logo .name{font-size:1.2rem}
+  nav.scrolled .logo .name{font-size:1.05rem}
+  .logo{min-width:0;flex:1 1 auto}
+  .logo .name{font-size:1.12rem}
+  .logo .sub{font-size:.56rem;letter-spacing:.14em}
+  .nav-call{flex:none;margin-left:0;padding:9px 14px;font-size:.95rem;white-space:nowrap}
   .hero .wrap{padding:64px 0 62px}
   .hero .eyebrow{font-size:.64rem;letter-spacing:.14em;gap:9px}
   .hero .eyebrow::before{width:26px}
@@ -473,6 +477,10 @@ html.motion-ready [data-reveal="clip"].inview{animation-name:revealClip}
   .final{min-height:640px}
   .final .wrap{padding:88px 0}
   .callbar{background:rgba(8,10,13,.88);backdrop-filter:blur(18px) saturate(150%);box-shadow:0 -18px 48px rgba(0,0,0,.34)}
+}
+@media (max-width:400px){
+  .hero-ctas{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%;font-size:.98rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
